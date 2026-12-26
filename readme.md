@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="JadwalKuliah.webp" alt="Preview" style="width:100%; height:auto;" />
+  <img src="Jadwal Kuliah 2027.png" alt="Preview" style="width:100%; height:auto;" />
 </p>
