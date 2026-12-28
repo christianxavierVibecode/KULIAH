@@ -1,0 +1,49 @@
+KASUS Exception Handling + Inner Class
+Deskripsi Kasus
+Sebuah lembaga pelatihan komputer menyediakan sistem registrasi peserta. Setiap peserta harus mengisi data berupa:
+•	Nama peserta.
+•	Umur peserta.
+•	Biaya pelatihan.
+Sistem memiliki aturan sebagai berikut:
+1.	Nama peserta tidak boleh kosong.
+2.	Umur peserta minimal 17 tahun.
+3.	Biaya pelatihan harus lebih besar dari nol.
+4.	Jika pengguna memasukkan umur atau biaya dengan format yang tidak sesuai, program harus menangani kesalahan tersebut.
+5.	Informasi hasil registrasi disimpan dan ditampilkan melalui sebuah Inner Class bernama DetailRegistrasi.
+Ketentuan program:
+1.	Buat kelas utama bernama Registrasi.
+2.	Buat atribut nama, umur, dan biaya pelatihan.
+3.	Buat method daftarPeserta() untuk melakukan proses registrasi.
+4.	Gunakan try-catch untuk menangani kesalahan input.
+5.	Gunakan throw untuk menghasilkan exception jika umur kurang dari 17 tahun atau biaya tidak valid.
+6.	Buat inner class bernama DetailRegistrasi di dalam kelas Registrasi.
+7.	Inner class bertugas menampilkan informasi peserta yang berhasil melakukan registrasi.
+Tugas yang harus dikerjakan mahasiswa:
+a. Buat rancangan kelas dari kasus tersebut.
+b. Buat program Java menggunakan Exception Handling.
+c. Terapkan minimal dua jenis penanganan kesalahan, yaitu:
+•	NumberFormatException untuk kesalahan format angka.
+•	IllegalArgumentException untuk umur atau biaya yang tidak memenuhi ketentuan.
+d. Buat Inner Class DetailRegistrasi untuk menampilkan data peserta.
+e. Uji program dengan minimal tiga kondisi berikut:
+Gambaran output yang diharapkan:
+Kondisi 1 – Registrasi berhasil:
+=== REGISTRASI PELATIHAN ===
+Nama  : Andi
+Umur  : 20
+Biaya : 500000
+
+Registrasi berhasil!
+
+=== DETAIL REGISTRASI ===
+Nama Peserta : Andi
+Umur         : 20 tahun
+Biaya        : Rp500000
+Kondisi 2 – Umur tidak memenuhi syarat:
+=== REGISTRASI PELATIHAN ===
+
+Nama  : Budi
+Umur  : 15
+
+Registrasi gagal!
+Umur minimal peserta adalah 17 tahun.

@@ -1,0 +1,42 @@
+KASUS Interface + Polimorfisme
+Deskripsi Kasus
+Sebuah aplikasi pembayaran digital menyediakan beberapa metode pembayaran, yaitu:
+1.	Pembayaran menggunakan E-Wallet.
+2.	Pembayaran menggunakan Transfer Bank.
+3.	Pembayaran menggunakan Kartu Kredit.
+Setiap metode pembayaran memiliki proses pembayaran yang berbeda, tetapi semuanya harus mengikuti aturan yang sama melalui sebuah interface bernama Pembayaran.
+Interface Pembayaran memiliki method:
+•	prosesPembayaran(double jumlah): untuk melakukan pembayaran.
+•	tampilkanMetode(): untuk menampilkan nama metode pembayaran.
+Selanjutnya, buat tiga kelas yang mengimplementasikan interface tersebut, yaitu:
+•	EWallet
+•	TransferBank
+•	KartuKredit
+Setiap kelas memiliki implementasi method yang berbeda.
+Ketentuan program:
+1.	Buat interface Pembayaran dengan dua method di atas.
+2.	Buat tiga kelas yang mengimplementasikan interface Pembayaran.
+3.	Setiap kelas harus memberikan informasi metode pembayaran yang digunakan.
+4.	Gunakan polimorfisme dengan membuat array atau kumpulan objek bertipe Pembayaran.
+5.	Lakukan pembayaran dengan jumlah yang sama, yaitu Rp250.000 untuk setiap metode.
+6.	Tampilkan metode pembayaran dan jumlah pembayaran.
+Tugas yang harus dikerjakan mahasiswa:
+a. Buat rancangan kelas dari kasus tersebut.
+b. Buat program Java sesuai ketentuan.
+c. Tunjukkan bagian program yang menggunakan interface  gunakan komentar
+d. Tunjukkan bagian program yang menerapkan polimorfisme gunakan komentar
+e. Jalankan program dan tampilkan hasil output-nya.
+Gambaran output yang diharapkan:
+=== SISTEM PEMBAYARAN DIGITAL ===
+
+Metode: E-Wallet
+Pembayaran sebesar Rp250000
+Pembayaran berhasil!
+
+Metode: Transfer Bank
+Pembayaran sebesar Rp250000
+Pembayaran berhasil!
+
+Metode: Kartu Kredit
+Pembayaran sebesar Rp250000
+Pembayaran berhasil!
